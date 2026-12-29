@@ -19,6 +19,8 @@
     "scripts/builder.js",
     "scripts/forms.js",
     "scripts/app.js",
+    "styles/deployors-media.css",
+    "scripts/deployors-media.js",
     "404.html",
     "robots.txt",
     "site.webmanifest",

@@ -22,6 +22,7 @@
 - `styles/editorial.css`
 - `styles/responsive.css`
 - `styles/animations.css`
+- `styles/deployors-media.css`
 
 ## ملفات التفاعل
 
@@ -30,6 +31,7 @@
 - `scripts/builder.js`
 - `scripts/forms.js`
 - `scripts/app.js`
+- `scripts/deployors-media.js`
 
 ## التشغيل والرفع
 
