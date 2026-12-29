@@ -1,2 +1,2 @@
 
-@keyframes pulse{50%{box-shadow:0 0 0 6px rgba(10,137,120,.14)}}@keyframes slide{to{transform:translateX(40%)}}.feature,.product{transition:transform .25s,box-shadow .25s}.feature:hover,.product:hover{transform:translateY(-3px);box-shadow:var(--shadow)}@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+.feature,.product{transition:transform .25s,box-shadow .25s}.feature:hover,.product:hover{transform:translateY(-3px);box-shadow:var(--shadow)}@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}

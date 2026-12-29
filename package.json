@@ -2,7 +2,7 @@
   "name": "deployors-site",
   "private": true,
   "version": "1.0.0",
-  "description": "بداية | مساحتك لبناء متجر",
+  "description": "متاجرك | مساحتك لبناء متجر",
   "scripts": {
     "start": "npx serve ."
   }

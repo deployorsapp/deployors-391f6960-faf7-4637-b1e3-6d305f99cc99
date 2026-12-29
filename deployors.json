@@ -1,5 +1,5 @@
 {
-  "name": "بداية | مساحتك لبناء متجر",
+  "name": "متاجرك | مساحتك لبناء متجر",
   "entry": "index.html",
   "format": "static-modular",
   "files": [
@@ -12,11 +12,13 @@
     "styles/features.css",
     "styles/builder.css",
     "styles/editorial.css",
+    "styles/onboarding.css",
     "styles/responsive.css",
     "styles/animations.css",
     "scripts/navigation.js",
     "scripts/data.js",
     "scripts/builder.js",
+    "scripts/onboarding.js",
     "scripts/forms.js",
     "scripts/app.js",
     "styles/deployors-media.css",

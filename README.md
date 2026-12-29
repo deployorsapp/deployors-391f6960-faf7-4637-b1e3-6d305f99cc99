@@ -1,4 +1,4 @@
-# بداية | مساحتك لبناء متجر
+# متاجرك | مساحتك لبناء متجر
 
 موقع أنشئ باستخدام Deployors.
 
@@ -20,6 +20,7 @@
 - `styles/features.css`
 - `styles/builder.css`
 - `styles/editorial.css`
+- `styles/onboarding.css`
 - `styles/responsive.css`
 - `styles/animations.css`
 - `styles/deployors-media.css`
@@ -29,6 +30,7 @@
 - `scripts/navigation.js`
 - `scripts/data.js`
 - `scripts/builder.js`
+- `scripts/onboarding.js`
 - `scripts/forms.js`
 - `scripts/app.js`
 - `scripts/deployors-media.js`

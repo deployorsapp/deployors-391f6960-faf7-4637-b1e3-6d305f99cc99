@@ -1,11 +1,12 @@
 <!DOCTYPE html>
-<html lang="ar" dir="rtl">
+<html lang="ar" dir="rtl" data-font="ibm-plex-sans-arabic" data-font-heading="ibm-plex-sans-arabic">
 <head>
 <link rel="stylesheet" href="styles/deployors-media.css"><script src="scripts/deployors-media.js"></script>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>بداية | مساحتك لبناء متجر</title>
+<title>متاجرك | مساحتك لبناء متجر</title>
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 48 48'%3E%3Cpath fill='%230a8978' d='M5 10h38l-3 10H8L5 10Z'/%3E%3Cpath fill='%23132730' d='M10 23h28v16H10z'/%3E%3Cpath fill='%23fbfcfa' d='M15 27h8v12h-8zM27 27h6v6h-6z'/%3E%3C/svg%3E">
+
 <link rel="stylesheet" href="styles/tokens.css">
 <link rel="stylesheet" href="styles/base.css">
 <link rel="stylesheet" href="styles/layout.css">
@@ -14,21 +15,30 @@
 <link rel="stylesheet" href="styles/features.css">
 <link rel="stylesheet" href="styles/builder.css">
 <link rel="stylesheet" href="styles/editorial.css">
+<link rel="stylesheet" href="styles/onboarding.css">
 <link rel="stylesheet" href="styles/responsive.css">
 <link rel="stylesheet" href="styles/animations.css">
 </head>
 <body>
 <header class="site">
 <div class="container head">
-<a href="#top" class="brand" aria-label="متاجرك، الصفحة الرئيسية"><svg viewBox="0 0 48 48" aria-hidden="true"><path fill="#0a8978" d="M5 10h38l-3 10H8L5 10Z"/><path fill="#132730" fill-rule="evenodd" d="M10 23h28v16H10V23Zm5 4v12h8V27h-8Zm12 0v6h6v-6h-6Z"/></svg><span>متاجرك</span></a>
+<a href="#top" class="brand" aria-label="متاجرك، الصفحة الرئيسية" data-home-link><svg viewBox="0 0 48 48" aria-hidden="true"><path fill="#0a8978" d="M5 10h38l-3 10H8L5 10Z"/><path fill="#132730" fill-rule="evenodd" d="M10 23h28v16H10V23Zm5 4v12h8V27h-8Zm12 0v6h6v-6h-6Z"/></svg><span>متاجرك</span></a>
 <button class="btn btn-outline btn-small menu-btn" type="button" aria-expanded="false" aria-controls="main-nav">القائمة</button>
-<nav class="nav" id="main-nav" aria-label="التنقل الرئيسي"><a href="#features">المزايا</a><a href="#builder">صمّم متجرك</a><a href="#how">كيف تبدأ</a><a href="#faq">الأسئلة</a><a class="btn btn-small" href="#builder">جرّب المعاينة</a></nav>
+<nav class="nav" id="main-nav" aria-label="التنقل الرئيسي">
+<a href="#features" data-home-link>المزايا</a>
+<a href="#builder" data-home-link>صمّم متجرك</a>
+<a href="#how" data-home-link>كيف تبدأ</a>
+<a href="#faq" data-home-link>الأسئلة</a>
+<a href="#create" data-open-create>تسجيل الدخول</a>
+<a class="btn btn-small" href="#create" data-open-create>أنشئ متجرك</a>
+</nav>
 </div>
 </header>
-<main id="top">
+
+<main id="top" data-view="home">
 <section class="hero">
 <div class="container hero-grid">
-<div><span class="badge"><span class="dot"></span> مساحة لفكرتك التجارية</span><h1>متجرك يبدأ من <span>فكرة.</span></h1><p class="lead">صمّم واجهة تعبّر عن علامتك، واعرض منتجاتك في تجربة تسوّق واضحة وجذابة.</p><div class="actions"><a class="btn" href="#builder">ابدأ بتصميم متجرك</a><a class="btn btn-outline" href="#features">اكتشف المزايا</a></div><div class="trust"><span>هوية تناسب مشروعك</span><span>واجهة واضحة للزوار</span><span>تجربة متجاوبة</span></div></div>
+<div><span class="badge"><span class="dot"></span> مساحة لفكرتك التجارية</span><h1>متجرك يبدأ من <span>فكرة.</span></h1><p class="lead">صمّم واجهة تعبّر عن علامتك، واعرض منتجاتك في تجربة تسوّق واضحة وجذابة.</p><div class="actions"><a class="btn" href="#create" data-open-create>ابدأ بإنشاء متجرك</a><a class="btn btn-outline" href="#features">اكتشف المزايا</a></div><div class="trust"><span>هوية تناسب مشروعك</span><span>واجهة واضحة للزوار</span><span>تجربة متجاوبة</span></div></div>
 <div class="scene" aria-label="تصور لواجهة متجر ولوحة تخصيص">
 <div class="scene-main panel"><div class="scene-head"><strong>مساحة متجرك</strong><span class="tag">معاينة التصميم</span></div><div class="scene-layout"><div class="scene-side"><b>المظهر</b><span>المنتجات</span><span>الأقسام</span><span>الطلبات</span></div><div class="scene-page"><small>متجر نَسق</small><strong>تفاصيل تحبها</strong><p>منتجات مختارة لكل يوم.</p><div class="scene-products">
 <div class="scene-product"><svg viewBox="0 0 80 80" aria-hidden="true"><ellipse cx="40" cy="70" rx="23" ry="4" fill="#d5e5dd"/><rect x="28" y="15" width="24" height="11" rx="3" fill="#132730"/><rect x="21" y="25" width="38" height="43" rx="8" fill="#0a8978"/><rect x="28" y="39" width="24" height="15" rx="2" fill="#fff"/><path d="M32 46h16" stroke="#132730" stroke-width="2"/></svg><b>عناية يومية</b></div>
@@ -38,7 +48,8 @@
 <div class="phone"><strong>متجر نَسق</strong><svg viewBox="0 0 80 80" aria-hidden="true"><rect x="6" y="8" width="68" height="62" rx="9" fill="#e2f1eb"/><path d="M27 25h26l4 33H23l4-33Z" fill="#0a8978"/><path d="M32 28v-6a8 8 0 0 1 16 0v6" fill="none" stroke="#132730" stroke-width="3"/><path d="M33 43h14" stroke="#fff" stroke-width="2"/></svg><span>منتجات مختارة</span></div>
 <div class="floating panel"><span class="floating-icon">✓</span><div><strong>متجرك بطابعك</strong><small>معاينة مباشرة</small></div></div>
 </div></div></section>
-<div class="ribbon" aria-hidden="true"><div><span>هوية المتجر</span><span>عرض المنتجات</span><span>تجربة التسوق</span><span>الطلبات</span><span>تصميم متجاوب</span><span>هوية المتجر</span><span>عرض المنتجات</span><span>تجربة التسوق</span><span>الطلبات</span></div></div>
+
+<div class="ribbon" aria-hidden="true"><div><span>هوية المتجر</span><span>عرض المنتجات</span><span>تجربة التسوق</span><span>الطلبات</span><span>تصميم متجاوب</span></div></div>
 
 <section id="features"><div class="container"><div class="heading"><div><p class="eyebrow">مساحة تجارتك</p><h2>كل تفصيلة تقرّب فكرتك من زوارك.</h2></div><p>واجهة مصممة لتسهيل الطريق من اكتشاف المنتج إلى اختياره.</p></div>
 <div class="bento">
@@ -51,8 +62,8 @@
 
 <section class="builder-section" id="builder"><div class="container"><div class="heading"><div><p class="eyebrow">مساحة التجربة</p><h2>شاهد متجرك وهو يأخذ شكله.</h2></div><p>غيّر الخيارات وشاهد واجهتك فورًا. هذه معاينة محلية لا تنشئ متجرًا منشورًا.</p></div>
 <div class="builder">
-<div class="controls panel"><h3>خصّص واجهتك</h3><p>ابدأ بالأساسيات، وجرّب أكثر من طابع.</p><label for="store-name"><span>اسم المتجر</span><input id="store-name" maxlength="35" value="متجر نَسق"></label><label for="store-type"><span>نوع النشاط</span><select id="store-type"><option value="lifestyle">منتجات متنوعة</option><option value="care">العناية الشخصية</option><option value="home">المنزل والمعيشة</option></select></label><div class="wide"><label>لون الهوية</label><div class="swatches" role="group" aria-label="لون هوية المتجر"><button class="swatch" type="button" data-color="#0a8978" style="--swatch:#0a8978" aria-label="أخضر" aria-pressed="true"></button><button class="swatch" type="button" data-color="#a45e47" style="--swatch:#a45e47" aria-label="طيني" aria-pressed="false"></button><button class="swatch" type="button" data-color="#405b92" style="--swatch:#405b92" aria-label="أزرق" aria-pressed="false"></button><button class="swatch" type="button" data-color="#69517b" style="--swatch:#69517b" aria-label="بنفسجي" aria-pressed="false"></button></div></div><button class="btn btn-outline wide" id="reset-builder" type="button">إعادة الخيارات</button><p class="wide">الأسماء والمنتجات في المعاينة أمثلة قابلة للتغيير.</p></div>
-<div><div class="preview-shell panel"><div class="preview-bar"><strong>معاينة المتجر</strong><span class="tag">عرض تفاعلي</span></div><div class="preview-store" id="preview-store"><div class="store-header"><strong id="preview-name">متجر نَسق</strong><button class="store-cart" id="cart-toggle" type="button" aria-expanded="false" aria-controls="cart-box">السلة <span id="cart-count">٠</span></button></div><div class="store-hero"><div><span class="store-label">مختارات بعناية</span><h3 id="preview-title">تفاصيل تحبها كل يوم.</h3><p id="preview-description">منتجات مختارة لترافق روتينك بأسلوب بسيط.</p></div><svg viewBox="0 0 180 170" aria-hidden="true"><ellipse cx="90" cy="151" rx="65" ry="9" fill="var(--store)" opacity=".15"/><path d="M42 58h94l9 80H33l9-80Z" fill="var(--store)"/><path d="M64 63V49a25 25 0 0 1 50 0v14" fill="none" stroke="#132730" stroke-width="7" stroke-linecap="round"/><path d="M47 72h12l-6 56H42l5-56Z" fill="#fff" opacity=".25"/><rect x="70" y="91" width="39" height="25" rx="4" fill="#fff"/><path d="M78 103h23" stroke="#132730" stroke-width="3" stroke-linecap="round"/></svg></div><div class="store-products"><h3>مختارات المتجر</h3><div class="product-grid" id="product-grid"></div></div><div class="cart-box" id="cart-box" hidden><strong>سلة المعاينة</strong><div id="cart-lines" class="cart-empty">السلة فارغة. أضف قطعة من المختارات.</div></div></div></div><p class="preview-note" role="status" id="preview-status">يمكنك إضافة منتجات المعاينة للسلة وتجربة تعديل الكمية.</p></div>
+<div class="controls panel"><h3>خصّص واجهتك</h3><p>ابدأ بالأساسيات، وجرّب أكثر من طابع.</p><label for="store-name"><span>اسم المتجر</span><input id="store-name" maxlength="35" value="متجر نَسق"></label><label for="store-type"><span>نوع النشاط</span><select id="store-type"><option value="lifestyle">منتجات متنوعة</option><option value="care">العناية الشخصية</option><option value="home">المنزل والمعيشة</option></select></label><div class="wide"><label>لون الهوية</label><div class="swatches" role="group" aria-label="لون هوية المتجر"><button class="swatch" type="button" data-color="#0a8978" style="--swatch:#0a8978" aria-label="أخضر" aria-pressed="true"></button><button class="swatch" type="button" data-color="#a45e47" style="--swatch:#a45e47" aria-label="طيني" aria-pressed="false"></button><button class="swatch" type="button" data-color="#405b92" style="--swatch:#405b92" aria-label="أزرق" aria-pressed="false"></button><button class="swatch" type="button" data-color="#69517b" style="--swatch:#69517b" aria-label="بنفسجي" aria-pressed="false"></button></div></div><button class="btn btn-outline wide" id="reset-builder" type="button">إعادة الخيارات</button><a class="btn wide" href="#create" data-open-create>أنشئ متجرك</a><p class="wide">الأسماء والمنتجات في المعاينة أمثلة قابلة للتغيير.</p></div>
+<div><div class="preview-shell panel"><div class="preview-bar"><strong>معاينة المتجر</strong><span class="tag">عرض تفاعلي</span></div><div class="preview-store" id="preview-store"><div class="store-header"><strong id="preview-name">متجر نَسق</strong><button class="store-cart" id="cart-toggle" type="button" aria-expanded="false" aria-controls="cart-box">السلة <span id="cart-count">٠</span></button></div><div class="store-hero"><div><span class="store-label">مختارات بعناية</span><h3 id="preview-title">تفاصيل تحبها كل يوم.</h3><p id="preview-description">منتجات مختارة لترافق روتينك بأسلوب بسيط.</p></div><svg viewBox="0 0 180 170" aria-hidden="true"><ellipse cx="90" cy="151" rx="65" ry="9" fill="var(--store)" opacity=".15"/><path d="M42 58h94l9 80H33l9-80Z" fill="var(--store)"/><path d="M64 63V49a25 25 0 0 1 50 0v14" fill="none" stroke="#132730" stroke-width="7" stroke-linecap="round"/><path d="M47 72h12l-6 56H42l5-56Z" fill="#fff" opacity=".25"/><rect x="70" y="91" width="39" height="25" rx="4" fill="#fff"/><path d="M78 103h23" stroke="#132730" stroke-width="3" stroke-linecap="round"/></svg></div><div class="store-products"><h3>مختارات المتجر</h3><div class="product-grid" id="product-grid"><p class="muted">فعّل البرامج النصية لعرض مختارات المتجر التفاعلية.</p></div></div><div class="cart-box" id="cart-box" hidden><strong>سلة المعاينة</strong><div id="cart-lines" class="cart-empty">السلة فارغة. أضف قطعة من المختارات.</div></div></div></div><p class="preview-note" role="status" id="preview-status">يمكنك إضافة منتجات المعاينة للسلة وتجربة تعديل الكمية.</p></div>
 </div></div></section>
 
 <section class="editorial" id="experience"><div class="container editorial-grid"><div><p class="eyebrow">تجربة متكاملة</p><h2>من أول زيارة، إلى اختيار يستحق العودة.</h2><p>هوية واضحة وعرض منظم يمنحان منتجاتك مساحة للظهور، ويجعلان التنقل بينها أكثر بساطة.</p><div class="actions"><a class="btn" href="#builder">جرّب تصميمك</a><a class="btn btn-outline" href="#contact">تواصل معنا</a></div></div><div class="editorial-art"><div class="editorial-window"><div class="window-top"><strong>رحلة المتسوق</strong><span class="tag">عرض توضيحي</span></div><div class="window-list"><div class="window-row"><div class="window-symbol">١</div><span><strong>استكشاف المنتجات</strong><small>تصنيفات وصور وأوصاف</small></span><b>←</b></div><div class="window-row"><div class="window-symbol">٢</div><span><strong>اختيار القطع</strong><small>إضافة ومراجعة السلة</small></span><b>←</b></div><div class="window-row"><div class="window-symbol">٣</div><span><strong>إرسال الطلب</strong><small>يحتاج إلى تنفيذ للمتجر الفعلي</small></span><b>←</b></div></div></div></div></div></section>
@@ -63,11 +74,86 @@
 
 <section class="contact" id="contact"><div class="container contact-grid"><div class="contact-copy"><p class="eyebrow">لنبدأ من فكرتك</p><h2>أخبرنا بما تريد بناءه.</h2><p>شارك نشاطك وما تحتاجه في متجرك، لتكون الخطوة التالية أوضح.</p></div><form class="contact-form panel" id="contact-form" novalidate><label for="name"><span>الاسم</span><input id="name" name="name" autocomplete="name" required><small class="field-error" id="name-error"></small></label><label for="phone"><span>رقم التواصل</span><input id="phone" name="phone" type="tel" autocomplete="tel" required><small class="field-error" id="phone-error"></small></label><label for="message"><span>نبذة عن مشروعك</span><textarea id="message" name="message" required></textarea><small class="field-error" id="message-error"></small></label><button class="btn" type="submit">إرسال التفاصيل</button><p class="status" id="form-status" role="status"></p></form></div></section>
 </main>
-<footer class="footer"><div class="container"><div class="footer-grid"><div><a href="#top" class="brand"><svg viewBox="0 0 48 48" aria-hidden="true"><path fill="#0a8978" d="M5 10h38l-3 10H8L5 10Z"/><path fill="#132730" fill-rule="evenodd" d="M10 23h28v16H10V23Zm5 4v12h8V27h-8Zm12 0v6h6v-6h-6Z"/></svg><span>متاجرك</span></a><p style="margin-top:12px">مساحة لتحويل فكرة متجرك إلى تجربة واضحة.</p></div><div><h3>المنصة</h3><nav><a href="#features">المزايا</a><a href="#builder">المعاينة</a><a href="#experience">التجربة</a></nav></div><div><h3>المساعدة</h3><nav><a href="#how">كيف تبدأ</a><a href="#faq">الأسئلة الشائعة</a></nav></div><div><h3>تواصل</h3><nav><a href="#contact">أرسل تفاصيل مشروعك</a></nav><p style="margin-top:12px">بيانات التواصل يضيفها صاحب المنصة.</p><h3 style="margin-top:20px">شركات الشحن</h3><ul class="dp-brands"><li><span data-brand="أرامكس">أرامكس</span></li></ul></div></div><div class="copyright">جميع الحقوق محفوظة لبداية.</div></div></footer>
+
+<main id="create" data-view="create" hidden>
+<section class="onboarding">
+<div class="container onboarding-grid">
+<div class="onboarding-intro">
+<p class="eyebrow">إنشاء متجرك</p>
+<h1>خطوتك الأولى نحو متجرك.</h1>
+<p>سجّل دخولك، ثم أضف بيانات متجرك وراجعها قبل الحفظ.</p>
+<ol class="journey" aria-label="خطوات إعداد المتجر">
+<li data-journey="account" class="active"><span class="journey-number">٠١</span><div><strong>حسابك</strong><small>سجّل دخولك أو أنشئ حسابًا</small></div></li>
+<li data-journey="details"><span class="journey-number">٠٢</span><div><strong>بيانات المتجر</strong><small>اختر الاسم والنشاط واللون</small></div></li>
+<li data-journey="review"><span class="journey-number">٠٣</span><div><strong>المراجعة</strong><small>راجع بياناتك ثم احفظها</small></div></li>
+</ol>
+<a class="btn btn-outline" style="margin-top:32px" href="#top" data-home-link>العودة للرئيسية</a>
+</div>
+
+<div class="panel flow-card">
+<div id="account-step">
+<div class="flow-progress" aria-hidden="true"><span class="active"></span><span></span><span></span></div>
+<p class="eyebrow">الخطوة الأولى</p>
+<h2>أهلًا بك في متاجرك</h2>
+<p class="intro">سجّل دخولك، أو أنشئ حسابًا جديدًا للمتابعة.</p>
+<div class="flow-tabs" role="tablist" aria-label="طريقة الدخول">
+<button type="button" role="tab" id="tab-signin" aria-selected="true" aria-controls="auth-form">تسجيل الدخول</button>
+<button type="button" role="tab" id="tab-signup" aria-selected="false" aria-controls="auth-form">إنشاء حساب</button>
+</div>
+<form class="flow-form" id="auth-form" novalidate>
+<label for="auth-email"><span>البريد الإلكتروني</span><input id="auth-email" type="email" autocomplete="email" required dir="ltr"><small class="field-error" id="auth-email-error"></small></label>
+<label for="auth-password"><span>كلمة المرور</span><input id="auth-password" type="password" autocomplete="current-password" minlength="8" required dir="ltr"><small class="field-error" id="auth-password-error"></small></label>
+<small id="password-help">لإنشاء حساب، استخدم كلمة مرور من ٨ أحرف على الأقل.</small>
+<button class="btn" id="auth-submit" type="submit">تسجيل الدخول والمتابعة</button>
+<p class="status" id="auth-status" role="status"></p>
+</form>
+<p class="flow-note">الحسابات وحفظ البيانات متاحان بعد نشر الموقع.</p>
+</div>
+
+<div id="details-step" hidden>
+<div class="flow-progress" aria-hidden="true"><span class="active"></span><span class="active"></span><span></span></div>
+<p class="eyebrow">الخطوة الثانية</p>
+<h2>عرّفنا على متجرك</h2>
+<p class="intro">أضف بيانات أساسية لتبدأ تجهيز فكرتك.</p>
+<div class="account-line"><span>الحساب: <strong id="account-email"></strong></span><button type="button" class="link-button" id="signout">تسجيل الخروج</button></div>
+<form class="flow-form" id="store-form" novalidate>
+<label for="new-store-name"><span>اسم المتجر</span><input id="new-store-name" maxlength="60" required placeholder="مثال: متجر نَسق"><small class="field-error" id="new-store-name-error"></small></label>
+<label for="new-store-type"><span>نوع النشاط</span><select id="new-store-type" required><option value="">اختر نشاط متجرك</option><option>منتجات متنوعة</option><option>العناية الشخصية</option><option>المنزل والمعيشة</option><option>الأزياء والإكسسوارات</option><option>الأطعمة والمشروبات</option><option>منتجات رقمية</option><option>نشاط آخر</option></select><small class="field-error" id="new-store-type-error"></small></label>
+<label for="new-store-color"><span>لون الهوية</span><select id="new-store-color"><option value="أخضر">أخضر</option><option value="طيني">طيني</option><option value="أزرق">أزرق</option><option value="بنفسجي">بنفسجي</option></select></label>
+<button class="btn" type="submit">مراجعة البيانات</button>
+<p class="status" id="details-status" role="status"></p>
+</form>
+</div>
+
+<div id="review-step" hidden>
+<div class="flow-progress" aria-hidden="true"><span class="active"></span><span class="active"></span><span class="active"></span></div>
+<p class="eyebrow">الخطوة الثالثة</p>
+<h2>راجع بيانات متجرك</h2>
+<p class="intro">تأكد من التفاصيل قبل حفظها في حسابك.</p>
+<div class="review"><div><span>اسم المتجر</span><strong id="review-name"></strong></div><div><span>النشاط</span><strong id="review-type"></strong></div><div><span>لون الهوية</span><strong id="review-color"></strong></div></div>
+<p class="flow-note">حفظ البيانات لا ينشئ متجرًا منشورًا أو يفعّل استقبال الطلبات.</p>
+<div class="flow-actions"><button class="btn btn-outline" type="button" id="edit-store">تعديل البيانات</button><button class="btn" type="button" id="save-store">حفظ بيانات المتجر</button></div>
+<p class="status" id="save-status" role="status"></p>
+</div>
+
+<div id="done-step" hidden>
+<div class="success-mark" aria-hidden="true">✓</div>
+<p class="eyebrow">اكتملت الخطوات</p>
+<h2>حُفظت بيانات متجرك</h2>
+<p class="intro">يمكنك الآن معاينة شكل المتجر. إنشاء متجر فعلي ونشره يحتاجان تنفيذًا إضافيًا.</p>
+<div class="flow-actions"><button class="btn" type="button" id="apply-preview">معاينة المتجر</button><a class="btn btn-outline" href="#top" data-home-link>العودة للرئيسية</a></div>
+</div>
+</div>
+</div>
+</section>
+</main>
+
+<footer class="footer"><div class="container"><div class="footer-grid"><div><a href="#top" class="brand" data-home-link><svg viewBox="0 0 48 48" aria-hidden="true"><path fill="#0a8978" d="M5 10h38l-3 10H8L5 10Z"/><path fill="#132730" fill-rule="evenodd" d="M10 23h28v16H10V23Zm5 4v12h8V27h-8Zm12 0v6h6v-6h-6Z"/></svg><span>متاجرك</span></a><p style="margin-top:12px">مساحة لتحويل فكرة متجرك إلى تجربة واضحة.</p></div><div><h3>المنصة</h3><nav><a href="#features" data-home-link>المزايا</a><a href="#builder" data-home-link>المعاينة</a><a href="#experience" data-home-link>التجربة</a><a href="#create" data-open-create>إنشاء متجرك</a></nav></div><div><h3>المساعدة</h3><nav><a href="#how" data-home-link>كيف تبدأ</a><a href="#faq" data-home-link>الأسئلة الشائعة</a></nav></div><div><h3>تواصل</h3><nav><a href="#contact" data-home-link>أرسل تفاصيل مشروعك</a></nav><p style="margin-top:12px">بيانات التواصل يضيفها صاحب المنصة.</p><h3 style="margin-top:20px">شركات الشحن</h3><ul class="dp-brands"><li><span data-brand="أرامكس">أرامكس</span></li></ul></div></div><div class="copyright">جميع الحقوق محفوظة لمتاجرك.</div></div></footer>
 
 <script src="scripts/navigation.js"></script>
 <script src="scripts/data.js"></script>
 <script src="scripts/builder.js"></script>
+<script src="scripts/onboarding.js"></script>
 <script src="scripts/forms.js"></script>
 <script src="scripts/app.js"></script>
 </body>
