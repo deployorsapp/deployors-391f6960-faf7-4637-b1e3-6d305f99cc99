@@ -1,6 +1,6 @@
 {
-  "name": "مدار | مساحة تبدأ منها المحادثة",
-  "short_name": "مدار | مساحة",
+  "name": "بداية | مساحتك لبناء متجر",
+  "short_name": "بداية | مساح",
   "start_url": "./index.html",
   "display": "browser",
   "lang": "ar",

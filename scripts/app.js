@@ -1,16 +1,12 @@
 
 try{
-document.querySelectorAll("[data-feed-tab]").forEach(button=>button.addEventListener("click",()=>{state.tab=button.dataset.feedTab;renderFeed()}));
-document.addEventListener("click",async event=>{
-const topic=event.target.closest("[data-topic]");if(topic){state.query=topic.dataset.topic;state.tab="discover";el("search-input").value=state.query;status("search-status","تُعرض نتائج الموضوع في الموجز.");renderFeed();el("feed")?.scrollIntoView({behavior:"smooth"});return}
-const action=event.target.closest("[data-action]");if(action){await handlePostAction(action);return}
-const follow=event.target.closest("[data-follow-author]");if(follow){follow.disabled=true;try{await toggleFollow(follow.dataset.followAuthor)}finally{follow.disabled=false}return}
-const profile=event.target.closest("[data-profile-author]");if(profile){const p=state.posts.find(x=>String(x.author)===profile.dataset.profileAuthor);if(p){state.profile={author:p.author,name:authorName(p),self:false};renderProfile();el("profile")?.scrollIntoView({behavior:"smooth"})}}
-});
-document.addEventListener("submit",event=>{if(event.target.matches("[data-reply-form]"))submitReply(event)});
-el("post-form")?.addEventListener("submit",submitPost);
-el("search-form")?.addEventListener("submit",event=>{event.preventDefault();state.query=el("search-input").value.trim();state.tab="discover";renderFeed();status("search-status",state.query?"تُعرض نتائج البحث في الموجز.":"تُعرض كل المنشورات في الموجز.");el("feed")?.scrollIntoView({behavior:"smooth"})});
-el("clear-search")?.addEventListener("click",()=>{state.query="";el("search-input").value="";renderFeed();status("search-status","تم مسح البحث.")});
+renderProducts();
+$("store-name")?.addEventListener("input",e=>{$("preview-name").textContent=e.target.value.trim()||"اسم متجرك"});
+$("store-type")?.addEventListener("change",e=>{previewState.type=e.target.value;previewState.cart={};renderProducts();$("preview-status").textContent="تغير النشاط وأُفرغت سلة المعاينة."});
+document.querySelectorAll("[data-color]").forEach(b=>b.addEventListener("click",()=>setColor(b.dataset.color)));
+$("product-grid")?.addEventListener("click",e=>{const b=e.target.closest("[data-add]");if(!b)return;previewState.cart[b.dataset.add]=(previewState.cart[b.dataset.add]||0)+1;renderCart();$("preview-status").textContent="أُضيفت القطعة إلى سلة المعاينة."});
+$("cart-toggle")?.addEventListener("click",e=>{const box=$("cart-box");box.hidden=!box.hidden;e.currentTarget.setAttribute("aria-expanded",String(!box.hidden))});
+$("cart-lines")?.addEventListener("click",e=>{const b=e.target.closest("[data-change]");if(!b)return;const id=b.dataset.change;previewState.cart[id]=Math.max(0,(previewState.cart[id]||0)+Number(b.dataset.delta));renderCart()});
+$("reset-builder")?.addEventListener("click",()=>{$("store-name").value="متجر نَسق";$("preview-name").textContent="متجر نَسق";$("store-type").value="lifestyle";previewState.type="lifestyle";previewState.cart={};setColor("#0a8978");renderProducts();$("preview-status").textContent="أُعيدت خيارات المعاينة."});
 }catch(e){console.error(e)}
-try{el("auth-form")?.addEventListener("submit",event=>{event.preventDefault();auth("up")});el("signin")?.addEventListener("click",()=>auth("in"));el("signout")?.addEventListener("click",()=>auth("out"))}catch(e){console.error(e)}
-try{(async()=>{try{if(typeof Deployors!=="undefined")state.user=await Deployors.user()}catch(e){state.user=null}updateUser();await loadSocial()})()}catch(e){status("feed-status","تعذّر تحميل الموجز.",true)}
+try{$("contact-form")?.addEventListener("submit",submitContact)}catch(e){console.error(e)}

@@ -1,19 +1,9 @@
 
-const state={user:null,posts:[],likes:[],follows:[],comments:{},tab:"discover",query:"",demo:false,profile:null};
-const samples=[{id:"sample-a",author:"sample-author-a",data:{name:"مساحة الأفكار",text:"ما الفكرة الصغيرة التي غيّرت طريقة عملك أو نظرتك إلى يومك؟",group:"أفكار"},demo:true},{id:"sample-b",author:"sample-author-b",data:{name:"قراءة وملاحظة",text:"أحب الكتب التي تترك وراءها أسئلة جديدة. ما كتابك الذي فعل ذلك؟",group:"الكتب"},demo:true},{id:"sample-c",author:"sample-author-c",data:{name:"دفتر التصميم",text:"أحيانًا يكون حذف التفصيل الزائد هو الخطوة التي تجعل التصميم أوضح.",group:"التصميم"},demo:true}];
-const el=id=>document.getElementById(id);
-const esc=value=>String(value??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
-function status(id,text,error=false){const node=el(id);if(node){node.textContent=text;node.classList.toggle("error",error)}}
-function authorName(post){return String(post?.data?.name||"عضو في مدار")}
-function isFollowing(author){return state.follows.some(f=>f.mine&&f.data?.target===author)}
-function myLike(id){return state.likes.find(l=>l.mine&&l.data?.post===id)}
-function displayName(){return "عضو في مدار"}
-async function loadSocial(){
-try{
-if(typeof Deployors==="undefined")throw new Error("الخدمة غير متاحة في المعاينة");
-const data=await Promise.all([Deployors.feed("public_posts"),Deployors.feed("public_likes"),Deployors.feed("public_follows")]);
-state.posts=Array.isArray(data[0])?data[0]:[];state.likes=Array.isArray(data[1])?data[1]:[];state.follows=Array.isArray(data[2])?data[2]:[];state.demo=false;
-status("feed-status",state.posts.length?"منشورات المجتمع":"لا توجد منشورات بعد. ابدأ المحادثة.");
-}catch(e){state.posts=samples;state.likes=[];state.follows=[];state.demo=true;status("feed-status","منشورات توضيحية. النشر بين المستخدمين يعمل بعد نشر الموقع.")}
-renderAll()
-}
+const catalogs={
+lifestyle:{title:"تفاصيل تحبها كل يوم.",description:"منتجات مختارة لترافق روتينك بأسلوب بسيط.",items:[{id:"bag",name:"حقيبة عملية",desc:"لتفاصيل يومك",shape:"bag"},{id:"cup",name:"كوب يومي",desc:"لحظاتك المفضلة",shape:"cup"},{id:"bottle",name:"قارورة عناية",desc:"لمسة بسيطة",shape:"bottle"}]},
+care:{title:"عناية تبدأ بتفاصيلك.",description:"مختارات للعناية اليومية بإيقاعك الخاص.",items:[{id:"bottle",name:"زيت العناية",desc:"لروتين يومي",shape:"bottle"},{id:"jar",name:"كريم مرطب",desc:"قوام ناعم",shape:"jar"},{id:"tube",name:"غسول لطيف",desc:"لبداية منعشة",shape:"tube"}]},
+home:{title:"بيت يشبه لحظاتك.",description:"تفاصيل عملية تضيف لمسة دافئة إلى مساحتك.",items:[{id:"cup",name:"كوب خزفي",desc:"للحظات الهادئة",shape:"cup"},{id:"vase",name:"مزهرية بسيطة",desc:"لمسة على الطاولة",shape:"vase"},{id:"jar",name:"وعاء تخزين",desc:"ترتيب بأناقة",shape:"jar"}]}
+};
+const $=id=>document.getElementById(id);
+const safe=value=>String(value??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+function art(shape){const parts={bag:'<path d="M29 43h62l7 63H22l7-63Z" fill="var(--store)"/><path d="M42 47V36a18 18 0 0 1 36 0v11" fill="none" stroke="#132730" stroke-width="5"/><rect x="46" y="65" width="28" height="18" rx="3" fill="#fff"/><path d="M51 74h18" stroke="#132730" stroke-width="2"/>',cup:'<path d="M28 35h54v47a20 20 0 0 1-20 20H48a20 20 0 0 1-20-20V35Z" fill="var(--store)"/><path d="M82 45h10a12 12 0 0 1 0 24H82" fill="none" stroke="#132730" stroke-width="5"/><path d="M36 45h38M39 52h18" stroke="#fff" stroke-width="3" opacity=".8"/>',bottle:'<rect x="48" y="14" width="24" height="15" rx="3" fill="#132730"/><rect x="52" y="28" width="16" height="8" fill="var(--store)"/><rect x="32" y="34" width="56" height="70" rx="12" fill="var(--store)"/><rect x="42" y="62" width="36" height="24" rx="3" fill="#fff"/><path d="M48 71h24M51 78h18" stroke="#132730" stroke-width="2"/>',jar:'<rect x="27" y="32" width="66" height="16" rx="5" fill="#132730"/><rect x="30" y="47" width="60" height="56" rx="10" fill="var(--store)"/><rect x="40" y="65" width="40" height="21" rx="3" fill="#fff"/><path d="M48 75h24" stroke="#132730" stroke-width="2"/>',tube:'<path d="M35 18h50l-5 72H40l-5-72Z" fill="var(--store)"/><rect x="42" y="90" width="36" height="14" rx="3" fill="#132730"/><rect x="45" y="45" width="30" height="20" rx="3" fill="#fff"/><path d="M50 55h20" stroke="#132730" stroke-width="2"/>',vase:'<path d="M47 20h26v17c0 9 20 15 20 38 0 20-13 29-33 29S27 95 27 75c0-23 20-29 20-38V20Z" fill="var(--store)"/><path d="M47 20h26M39 72c0-13 9-19 11-24" fill="none" stroke="#fff" stroke-width="4" opacity=".6"/><path d="M53 75h14" stroke="#132730" stroke-width="2"/>'};return `<svg viewBox="0 0 120 120" aria-hidden="true"><ellipse cx="60" cy="108" rx="42" ry="6" fill="#132730" opacity=".1"/>${parts[shape]||parts.bag}</svg>`}

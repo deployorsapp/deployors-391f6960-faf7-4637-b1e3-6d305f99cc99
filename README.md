@@ -1,4 +1,4 @@
-# مدار | مساحة تبدأ منها المحادثة
+# بداية | مساحتك لبناء متجر
 
 موقع أنشئ باستخدام Deployors.
 
@@ -17,9 +17,9 @@
 - `styles/layout.css`
 - `styles/components.css`
 - `styles/hero.css`
-- `styles/feed.css`
-- `styles/conversation.css`
-- `styles/explore.css`
+- `styles/features.css`
+- `styles/builder.css`
+- `styles/editorial.css`
 - `styles/responsive.css`
 - `styles/animations.css`
 
@@ -27,7 +27,7 @@
 
 - `scripts/navigation.js`
 - `scripts/data.js`
-- `scripts/social.js`
+- `scripts/builder.js`
 - `scripts/forms.js`
 - `scripts/app.js`
 
