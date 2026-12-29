@@ -1,0 +1,2 @@
+
+@keyframes pulse{50%{box-shadow:0 0 0 5px rgba(0,127,120,.12)}}.reveal{transition:transform .25s}.post,.account-card{transition:box-shadow .25s,transform .25s}.post:hover,.account-card:hover{box-shadow:var(--shadow)}@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
